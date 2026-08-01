@@ -5,3 +5,6 @@ def test_addition():
 
 def test_soustraction():
     assert soustraction(5, 2) == 3
+
+def test_addition():
+    assert addition(2, 3) == 6
