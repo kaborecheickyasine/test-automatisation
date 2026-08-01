@@ -8,3 +8,6 @@ def test_soustraction():
 
 def test_addition():
     assert addition(2, 3) == 5
+
+def multiplication(a, b):
+    return a * b    
